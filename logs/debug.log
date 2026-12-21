@@ -368,3 +368,4 @@
 - public/i18n/de.json, en.json: role of the second and third reference set to Fullstack Developer (changed by the user)
 - src/app/pages/home/references/references.ts, public/i18n/de.json, en.json: third reference gets name and LinkedIn link, placeholder quote replaced with a coming soon note
 - public/i18n/de.json, en.json, README.md: text of the third reference (Stefan Schmotzer) added in German and English
+- public/i18n/de.json, en.json: third reference text shortened
