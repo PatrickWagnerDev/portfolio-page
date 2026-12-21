@@ -367,3 +367,4 @@
 - src/app/pages/project-detail/project-detail.ts, .spec.ts: the next project link stays at the same place on the screen when switching projects
 - public/i18n/de.json, en.json: role of the second and third reference set to Fullstack Developer (changed by the user)
 - src/app/pages/home/references/references.ts, public/i18n/de.json, en.json: third reference gets name and LinkedIn link, placeholder quote replaced with a coming soon note
+- public/i18n/de.json, en.json, README.md: text of the third reference (Stefan Schmotzer) added in German and English
