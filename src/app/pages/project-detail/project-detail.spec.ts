@@ -30,7 +30,7 @@ describe('ProjectDetail', () => {
     expect(element.querySelector('.coming-soon-banner')).toBeNull();
   });
 
-  it('should open the next project without moving the scroll position', () => {
+  it('should open the next project without letting the router scroll', () => {
     const NAVIGATE_SPY = vi.spyOn(TestBed.inject(Router), 'navigate').mockResolvedValue(true);
     element.querySelector<HTMLAnchorElement>('.next-link')?.click();
     expect(NAVIGATE_SPY).toHaveBeenCalledWith(['/project', 'the-last-spellbound'], { scroll: 'manual' });
