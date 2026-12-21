@@ -63,8 +63,8 @@
   "projectData": {
     "join": {
       "description": "A kanban board for managing tasks with drag and drop, subtasks, priorities and a contact list. Built in a team with Angular, TypeScript and Supabase.",
-      "details": "Short text that describes your role or the workflow for this specific project. Let a recruiter know more about your knowledge and ability to work independently or collaboratively in a structured way.",
-      "duration": "5 weeks"
+      "details": "Join was a group project by a total of three developers, following SCRUM. My part was planning, organisation, testing, the database and the login. The kanban board has four columns with drag and drop, search and subtask progress. It also includes contact management, a summary page, and sign-up and guest access via Supabase.",
+      "duration": "3 weeks"
     },
     "the-last-spellbound": {
       "description": "A fantasy jump-and-run for keyboard and smartphone, played right in the browser. Fight through three levels, each ending with a boss and each harder than the last. Built with object-oriented JavaScript on a canvas.",

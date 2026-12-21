@@ -24,8 +24,8 @@ describe('ProjectDetail', () => {
     expect(element.querySelector('.next-link')?.getAttribute('href')).toBe('/project/the-last-spellbound');
   });
 
-  it('should show the coming soon banner for a project that is not finished', () => {
-    expect(element.querySelector('.coming-soon-banner')).not.toBeNull();
+  it('should not show the coming soon banner for a finished project', () => {
+    expect(element.querySelector('.coming-soon-banner')).toBeNull();
   });
 
   it('should render one icon for each technology', () => {

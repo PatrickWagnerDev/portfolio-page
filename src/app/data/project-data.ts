@@ -25,10 +25,10 @@ export const PROJECT_INFOS: ProjectInfo[] = [
     title: 'Join',
     technologies: ['HTML', 'CSS', 'TypeScript', 'Angular', 'Supabase'],
     image: '/design-material/project-screenshots/join.webp',
-    githubUrl: '',
-    liveUrl: '',
+    githubUrl: 'https://github.com/PatrickWagnerDev/Join',
+    liveUrl: 'https://join.patrickwagnerdev.de',
     featured: true,
-    comingSoon: true,
+    comingSoon: false,
   },
   {
     id: 'the-last-spellbound',

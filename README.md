@@ -38,7 +38,7 @@ The design template and individual design elements are free to use and were prov
 
 > **Current Status:** In Development
 
-Responsive layout and German/English translation are done. Live hosting, real references and the Join project are still pending.
+Responsive layout, German/English translation, live hosting and the Join project are done. Two real references are still pending.
 
 ## Local Development
 
