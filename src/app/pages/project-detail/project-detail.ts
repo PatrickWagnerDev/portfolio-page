@@ -1,5 +1,5 @@
-import { Component, computed, input } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Component, computed, inject, input } from '@angular/core';
+import { Router, RouterLink } from '@angular/router';
 import { TranslatePipe } from '@ngx-translate/core';
 import { Reveal } from '../../shared/reveal/reveal';
 import { RoundSticker } from '../../shared/round-sticker/round-sticker';
@@ -23,8 +23,22 @@ export class ProjectDetail {
   /** The project after the current one, wraps around to the first project. */
   protected nextProject = computed(() => this.getNeighbor(1));
 
+  /** Router used to switch to the next project. */
+  private readonly router = inject(Router);
+
   /** Gives the template access to the icon path helper. */
   protected readonly getSkillIconPath = getSkillIconPath;
+
+  /**
+   * Opens the next project and keeps the current scroll position.
+   * Clicks with a modifier key keep the default behaviour of the link.
+   * @param event - Click on the next project link.
+   */
+  protected openNextProject(event: MouseEvent): void {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    this.router.navigate(['/project', this.nextProject().id], { scroll: 'manual' });
+  }
 
   /**
    * Finds a neighbor of the current project in the list and wraps around at both ends.

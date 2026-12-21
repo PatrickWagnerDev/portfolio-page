@@ -1,4 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { Router } from '@angular/router';
+import { vi } from 'vitest';
 import { stubBrowserApis, TEST_PROVIDERS } from '../../testing/test-setup';
 import { ProjectDetail } from './project-detail';
 
@@ -26,6 +28,12 @@ describe('ProjectDetail', () => {
 
   it('should not show the coming soon banner for a finished project', () => {
     expect(element.querySelector('.coming-soon-banner')).toBeNull();
+  });
+
+  it('should open the next project without moving the scroll position', () => {
+    const NAVIGATE_SPY = vi.spyOn(TestBed.inject(Router), 'navigate').mockResolvedValue(true);
+    element.querySelector<HTMLAnchorElement>('.next-link')?.click();
+    expect(NAVIGATE_SPY).toHaveBeenCalledWith(['/project', 'the-last-spellbound'], { scroll: 'manual' });
   });
 
   it('should render one icon for each technology', () => {

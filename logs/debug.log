@@ -363,3 +363,4 @@
 - README.md: project status updated (hosting and Join done, two references pending)
 - public/design-material/project-screenshots: join.webp replaced by join-board.webp with the current board on the laptop, path in project-data.ts updated
 - src/app/pages/home/references/references.ts, public/i18n/de.json, en.json, README.md: second reference added (Naiba Radshabov) with LinkedIn link and translation
+- src/app/pages/project-detail/project-detail.html, .ts, .spec.ts: the next project link keeps the scroll position, test added
