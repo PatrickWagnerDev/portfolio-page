@@ -361,3 +361,4 @@
 - src/app/pages/home/references/references.ts, public/i18n/de.json, en.json: references two and three replaced with placeholder names, links to linkedin.com and placeholder quotes, roles set to Fullstack Developer (entered by the user)
 - src/app/data/project-data.ts, public/i18n/de.json, en.json, project-detail.spec.ts: Join published with GitHub and live link, details and duration, coming soon banner removed, test adjusted
 - README.md: project status updated (hosting and Join done, two references pending)
+- public/design-material/project-screenshots: join.webp replaced by join-board.webp with the current board on the laptop, path in project-data.ts updated

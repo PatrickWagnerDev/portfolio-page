@@ -24,7 +24,7 @@ export const PROJECT_INFOS: ProjectInfo[] = [
     id: 'join',
     title: 'Join',
     technologies: ['HTML', 'CSS', 'TypeScript', 'Angular', 'Supabase'],
-    image: '/design-material/project-screenshots/join.webp',
+    image: '/design-material/project-screenshots/join-board.webp',
     githubUrl: 'https://github.com/PatrickWagnerDev/Join',
     liveUrl: 'https://join.patrickwagnerdev.de',
     featured: true,
