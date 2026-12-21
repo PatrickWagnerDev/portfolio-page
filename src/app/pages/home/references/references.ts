@@ -26,6 +26,6 @@ export class References {
   protected readonly references: Reference[] = [
     { id: 'first', name: 'Jinsoo Jang', profileUrl: 'https://www.linkedin.com/in/jinsoo-jang/' },
     { id: 'second', name: 'Naiba Radshabov', profileUrl: 'https://www.linkedin.com/in/naibamirzayeva/' },
-    { id: 'third', name: 'Dema Demonia', profileUrl: 'https://www.linkedin.com/' },
+    { id: 'third', name: 'Stefan Schmotzer', profileUrl: 'https://www.linkedin.com/in/stefan-schmotzer/' },
   ];
 }
